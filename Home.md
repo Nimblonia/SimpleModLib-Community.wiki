@@ -26,10 +26,17 @@
 ### 🚀 Why SimpleModLib?
 The main goal of this library is to bridge the gap between different Minecraft versions and reduce the learning curve for beginners. By providing a unified API, you can focus on <b>what</b> you want to create, rather than <b>how</b> to fix breaking changes between updates.
 
-### 🛠️ Getting Started
-Ready to simplify your workflow?
+<hr />
 
-comming soon...
+### 🛠️ Getting Started
+Ready to simplify your workflow? Follow our guide to set up your environment and create your first cross-version component.
+
+<p align="center">
+  <a href="https://github.com/Nimblonia/SimpleModLib-Community/wiki/Quick-Start-Guide">
+    <b>👉 Click here for the Quick Start Guide</b>
+  </a>
+</p>
+
 <hr />
 
 <p align="center">
