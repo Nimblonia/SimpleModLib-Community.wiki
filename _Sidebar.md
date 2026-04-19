@@ -11,8 +11,6 @@
 
 #### 🛠️ **Core System**
 * [**Registry Manager**](Registry-Manager)
-* [**Platform Concept**](Platform-Concept)
-* [**Cross-Version Support**](Cross-Version-Support)
 
 ---
 
