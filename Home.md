@@ -10,7 +10,7 @@
 <hr />
 
 ### 📖 Overview
-<b>SimpleModLib</b> is a development library designed to simplify Minecraft modding. It condenses complex, multi-step processes—such as creating items, blocks, and entities—into a few concise lines of code.
+<b>SimpleModLib</b> is a development library designed to simplify Minecraft modding. It condenses complex, multi-step processes such as creating items, blocks, and entities into a few concise lines of code.
 
 ### ✨ Key Features
 
