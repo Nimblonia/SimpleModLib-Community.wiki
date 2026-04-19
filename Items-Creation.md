@@ -108,7 +108,98 @@ ItemsEntry.create("diamond_apple", "Diamond Apple", "your_mod_id:item/diamond_ap
 
 <hr />
 
+<h2>⚔️ Tools Creation</h2>
+<p>Beyond standard items and food, <b>SimpleModLib</b> provides a dedicated system for creating tools (Pickaxes, Swords, Axes, etc.) with custom stats and automatic DataGen support.</p>
+
+<p>To create a tool, use the static method <code>ToolsEntry.create()</code>. This method requires specific parameters to define the tool's behavior and tier.</p>
+
+<pre><code>ToolsEntry.create(String item_id, String item_name, String texture_location, ToolType toolType, SimpleTier tier)</code></pre>
+
+<h3>Parameters Description:</h3>
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left">Parameter</th>
+      <th align="left">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>toolType</code></td>
+      <td>The type of tool being created. Use the <code>ToolsEntry.ToolType</code> enum (e.g., <code>PICKAXE</code>, <code>SWORD</code>, <code>AXE</code>, <code>SHOVEL</code>, <code>HOE</code>).</td>
+    </tr>
+    <tr>
+      <td><code>tier</code></td>
+      <td>A <code>SimpleTier</code> record containing the technical stats (durability, speed, etc.) for the tool.</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h3>🛠️ Defining a Tier (SimpleTier)</h3>
+<p>The <code>SimpleTier</code> record allows you to define custom material properties without creating complex vanilla classes. It uses the following parameters:</p>
+
+<pre><code>SimpleTier(int uses, float speed, float attackDamageBonus, int level, int enchantmentValue, String repairIngredientID)</code></pre>
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left">Field</th>
+      <th align="left">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>uses</code></td>
+      <td>The total durability (number of uses) of the tool.</td>
+    </tr>
+    <tr>
+      <td><code>speed</code></td>
+      <td>Mining speed (e.g., how fast a pickaxe breaks blocks).</td>
+    </tr>
+    <tr>
+      <td><code>attackDamageBonus</code></td>
+      <td>The base attack damage added to the tool.</td>
+    </tr>
+    <tr>
+      <td><code>level</code></td>
+      <td>Harvest level: 0 (Wood/Gold), 1 (Stone), 2 (Iron), 3 (Diamond), 4 (Netherite).</td>
+    </tr>
+    <tr>
+      <td><code>enchantmentValue</code></td>
+      <td>The enchantability level (higher means better enchantments at the table).</td>
+    </tr>
+    <tr>
+      <td><code>repairIngredientID</code></td>
+      <td>The Registry ID of the item used to repair this tool in an anvil (e.g., <code>"minecraft:stick"</code>).</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h3>Example: Creating a "Super Stick" Sword</h3>
+<p>Here is how to create a custom sword with high damage and Netherite-level harvest capabilities:</p>
+
+<pre><code>
+ToolsEntry.create("super_stick", "Super Stick", "minecraft:item/stick", ToolsEntry.ToolType.SWORD,
+    new ToolsEntry.SimpleTier(
+        100,                  // Durability
+        5.0f,                 // Speed
+        10.0f,                // Attack Damage Bonus
+        4,                    // Harvest Level (Netherite)
+        10,                   // Enchantability
+        "minecraft:stick"     // Repair Ingredient
+    )
+)
+</code></pre>
+
+<hr />
+
 <p align="center">
   <b>Ready to add blocks?</b><br>
   <a href="Blocks-Creation">Go to Blocks Creation</a>
 </p>
+
+
