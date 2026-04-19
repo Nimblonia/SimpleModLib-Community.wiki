@@ -129,7 +129,7 @@ public class DataGeneration {
 
 <p align="center">
   <b>Next Steps:</b><br>
-  <a href="link-page-items">Creating Items</a> | 
+  <a href="https://github.com/Nimblonia/SimpleModLib-Community/wiki/Items-Creation">Creating Items</a> | 
   <a href="link-page-blocks">Creating Blocks</a> | 
   <a href="link-page-drops">Handling Drops</a>
 </p>
