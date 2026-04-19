@@ -51,5 +51,5 @@ public class MOD {
 <hr />
 
 <p align="center">
-  <b>Next:</b> <a href="link-to-registries">Learn how to register Items and Blocks using the Platform instance.</a>
+  <b>Next:</b> <a href="https://github.com/Nimblonia/SimpleModLib-Community/wiki/Registry-Manager">Learn how to use Registry Manager.</a>
 </p>
