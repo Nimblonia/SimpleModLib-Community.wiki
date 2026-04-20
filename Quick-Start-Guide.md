@@ -17,7 +17,7 @@
 <p><i>Example:</i> If you are developing for Forge 1.20.1, you would use: <code>VersionPlatform.MINECRAFT_PLATFORM.FORGE_1_20_1</code>.</p>
 
 <h3>2. Initializing the Platform</h3>
-<p>After creating the platform, you must call its initialization method. For Forge, this requires the <b>Mod Event Bus</b> and your <b>Mod ID</b>.</p>
+<p>After creating the platform, you must call its initialization method. For Forge, this requires the <b>Mod Event Bus</b>.</p>
 <blockquote>
     <b>Note:</b> It is highly recommended to store the Platform instance in a static variable within your main Mod class for easy access.
 </blockquote>
@@ -43,7 +43,7 @@ public class MOD {
         Platform = (Forge1_20_1Platform) VersionPlatform.createPlatform(MODID, VersionPlatform.MINECRAFT_PLATFORM.FORGE_1_20_1);
         
         // 2. Initialize the platform
-        Platform.initialization(modEventBus, MODID);
+        Platform.initialization(modEventBus);
     }
 }
 </code></pre>
