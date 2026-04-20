@@ -64,21 +64,72 @@ List&lt;BlocksEntry.BlockData&gt; blockData = new ArrayList&lt;&gt;(List.of(
 <hr />
 
 <h2>💎 Custom Loot Tables (Block Drops)</h2>
-<p>One of the most powerful features is the ability to define drops directly in the block declaration. These will be generated as <b>Loot Table JSONs</b> automatically.</p>
-
-<h3>Methods:</h3>
-<ul>
-  <li><code>.addBlockDrop(String item_id, int min, int max, float chance)</code>: Basic drop.</li>
-  <li><code>.addBlockDrop(String item_id, int min, int max, float chance, List&lt;Object&gt; conditions)</code>: Conditional drop.</li>
-</ul>
-
-<h3>Example: Multiple Drops</h3>
-<p>In this example, we create an ore that always drops its raw material and has a 20% chance to drop a diamond:</p>
+<p>You can define drops directly in the block declaration. These will be generated as <b>Loot Table JSONs</b> automatically.</p>
 
 <pre><code>
-BlocksEntry.create("bauxite_ore", "Bauxite Ore", "your_modid:block/minerals/bauxite/bauxite_ore")
+BlocksEntry.create("bauxite_ore", "Bauxite Ore", "your_modid:block/bauxite_ore")
             .addBlockDrop("your_mod_id:raw_bauxite", 1, 3, 1.0f) // 100% chance to drop 1-3
             .addBlockDrop("minecraft:diamond", 1, 2, 0.2f)      // 20% chance to drop 1-2
 </code></pre>
 
 <hr />
+
+<h2>⛏️ Mining Settings (BlockMineableSettings)</h2>
+<p>The <code>BlockMineableSettings</code> record tells the DataGen which tool is needed to break the block and drop its items.</p>
+
+<pre><code>BlockMineableSettings(ToolType toolType, ToolQuality toolQuality)</code></pre>
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left">Parameter</th>
+      <th align="left">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>toolType</code></td>
+      <td>Enum <code>BlockMineableSettings.ToolType</code> (e.g., <code>PICKAXE</code>, <code>AXE</code>, <code>SHOVEL</code>).</td>
+    </tr>
+    <tr>
+      <td><code>toolQuality</code></td>
+      <td>Enum <code>BlockMineableSettings.ToolQuality</code> (e.g., <code>STONE</code>, <code>IRON</code>, <code>DIAMOND</code>).</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h2>🎨 Custom States (CustomState)</h2>
+<p>The <code>CustomState</code> record allows the Registry Manager to generate the <b>blockstates JSON</b>, assigning different models or rotations based on block properties.</p>
+
+<pre><code>CustomState(Map&lt;String, String&gt; conditions, String modelLocation, int rotationX, int rotationY)</code></pre>
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left">Parameter</th>
+      <th align="left">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>conditions</code></td>
+      <td>A map of block property conditions. Key: property name (e.g., <code>"axis"</code>), Value: value (e.g., <code>"x"</code>).</td>
+    </tr>
+    <tr>
+      <td><code>modelLocation</code></td>
+      <td>Path to the JSON model resource in your assets.</td>
+    </tr>
+    <tr>
+      <td><code>rotationX / rotationY</code></td>
+      <td>Model rotation on the X/Y axis (Valid values: 0, 90, 180, 270).</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<p align="center">
+  <b>Next:</b> <a href="">Coming soon...</a>
+</p>
