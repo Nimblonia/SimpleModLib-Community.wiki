@@ -16,7 +16,7 @@
 
 #### 📦 **Content Creation**
 * 💎 [Items Creation](Items-Creation)
-* 🧱 [Blocks & Ores](Blocks-Creation)
+* 🧱 [Blocks Creation](Blocks-Creation)
 * 🛡️ [Entities & Mobs](Entities-Creation)
 * 🍱 [Menus & GUIs](Menus-Creation)
 
