@@ -66,6 +66,10 @@
       <td><code>.setWorldModifierDatas(...)</code></td>
       <td>Handle World Generation (Ores, features, and modifiers).</td>
     </tr>
+    <tr>
+      <td><code>.setTabEntries(...)</code></td>
+      <td>Register all Tabs content.</td>
+    </tr>
   </tbody>
 </table>
 
