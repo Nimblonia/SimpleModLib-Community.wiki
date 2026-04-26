@@ -131,5 +131,5 @@ BlocksEntry.create("bauxite_ore", "Bauxite Ore", "your_modid:block/bauxite_ore")
 <hr />
 
 <p align="center">
-  <b>Next:</b> <a href="">Coming soon...</a>
+  <b>Ready to add Block Entities?</b><br><a href="https://github.com/Nimblonia/SimpleModLib-Community/wiki/Blocks-Entities-Creation">Go to Block Entities Creation</a>
 </p>
