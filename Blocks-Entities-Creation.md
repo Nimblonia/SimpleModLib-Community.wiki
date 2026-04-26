@@ -1,4 +1,4 @@
-<h1>🛡️ Block Entities Creation</h1>
+<h1>🧱⚙️ Block Entities Creation</h1>
 
 <p>Creating <b>Block Entities</b> (formerly known as Tile Entities) with <b>SimpleModLib</b> is highly efficient. The library automatically handles the registration of the Block Entity, the associated Block, its Item, and all necessary <b>DataGen</b> resources in a single step.</p>
 
