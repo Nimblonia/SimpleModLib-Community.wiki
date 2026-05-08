@@ -1,4 +1,4 @@
-<h1>🎨 Creative Tabs Creation</h1>
+<h1>🎨 Tabs Creation</h1>
 
 <p><b>SimpleModLib</b> simplifies the process of creating custom Creative Mode Tabs. The library automatically handles the registration and the <b>DataGen</b> necessary to display your tabs and their contents in the game.</p>
 
