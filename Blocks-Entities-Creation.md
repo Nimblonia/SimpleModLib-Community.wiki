@@ -48,7 +48,7 @@ List&lt;BlockEntitysEntry.BlockEntityData&gt; blockEntityData = new ArrayList&lt
 <p>In this example, we create a "Radio" block entity. Note how we define both the entity logic and the block properties (including a custom block class) in the same block of code:</p>
 
 <pre><code>
-BlockEntitysEntry.createBlockEntity("radio",
+BlockEntitysEntry.createBlockEntity(
     // 1. Define the Block Entity constructor
     (type, pos, state) -> new RadioBlockEntity((BlockEntityType&lt;?&gt;) type, (BlockPos) pos, (BlockState) state),
     
