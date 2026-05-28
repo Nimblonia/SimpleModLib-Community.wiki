@@ -20,7 +20,7 @@ List&lt;BlockEntitysEntry.BlockEntityData&gt; blockEntityData = new ArrayList&lt
 <h2>2. Creating a Block Entity</h2>
 <p>To define a new Block Entity, use the static method <code>BlockEntitysEntry.createBlockEntity()</code>. This method links your custom logic with a block definition.</p>
 
-<pre><code>BlockEntitysEntry.createBlockEntity(String id, CustomBlockEntityClass customClass, BlocksEntry.BlockData blockData)</code></pre>
+<pre><code>BlockEntitysEntry.createBlockEntity(CustomBlockEntityClass customClass, BlocksEntry.BlockData blockData)</code></pre>
 
 <h3>Parameters Description:</h3>
 <table width="100%">
@@ -31,10 +31,6 @@ List&lt;BlockEntitysEntry.BlockEntityData&gt; blockEntityData = new ArrayList&lt
     </tr>
   </thead>
   <tbody>
-    <tr>
-      <td><code>blockentity_id</code></td>
-      <td>The unique ID for the Block Entity.</td>
-    </tr>
     <tr>
       <td><code>customClass</code></td>
       <td>A lambda or reference to your custom class that extends <code>BlockEntity</code>.</td>
